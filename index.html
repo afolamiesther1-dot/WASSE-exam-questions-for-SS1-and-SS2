@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SS1 and SS2 WASSCE-aligned practice questions for Science and Arts students.">
+  <title>WASSCE Practice | SS1 &amp; SS2</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="qbank-core.js" defer></script>
+  <script src="qbank-science.js" defer></script>
+  <script src="qbank-generated.js" defer></script>
+  <script src="style.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="WASSCE Practice home"><span class="brand-mark">W</span><span>WASSCE<span class="brand-light">Practice</span></span></a>
+    <button class="print-button" id="printButton" type="button">Print questions</button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR STUDY ROOM · SS1 &amp; SS2</p>
+        <h1>Practise today.<br><span>Walk in ready.</span></h1>
+        <p class="hero-description">A broad WASSCE-aligned practice bank for Science and Arts students. Choose a class, pathway and subject, then test what you know.</p>
+        <div class="hero-meta"><span class="live-dot"></span><strong>1,630 questions</strong><span>1,600 objective · 30 theory</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="book-card"><span class="book-label">PRACTICE SET</span><strong>SS1<br>&amp; SS2</strong><span class="book-lines"></span><span class="book-lines short"></span><span class="book-chip">2026</span></div><span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✦</span></div>
+    </section>
+    <section class="stats" aria-label="Question bank summary">
+      <div class="stat"><span class="stat-number">1,600</span><span>Objective questions</span></div><div class="stat"><span class="stat-number">30</span><span>Theory questions</span></div><div class="stat"><span class="stat-number">16</span><span>Subject areas</span></div><div class="stat"><span class="stat-number">2</span><span>Class levels</span></div>
+    </section>
+    <section class="practice-section" id="practice">
+      <div class="section-heading"><div><p class="eyebrow">QUESTION BANK</p><h2>Choose your practice</h2></div><p class="section-note">100 objectives per subject. Submit answers to see the key; choose a subject for its 45-minute test.</p></div>
+      <div class="filters">
+        <label>Class<select id="classFilter"><option value="all">SS1 &amp; SS2</option><option value="SS1">SS1</option><option value="SS2">SS2</option></select></label>
+        <label>Pathway<select id="pathFilter"><option value="all">Science &amp; Arts</option><option value="Science">Science</option><option value="Arts">Arts</option></select></label>
+        <label>Subject<select id="subjectFilter"><option value="all">All subjects</option></select></label>
+        <label class="search-label">Find a topic<input id="searchInput" type="search" placeholder="Search questions…" autocomplete="off"></label>
+      </div>
+      <div class="tabs-row">
+        <div class="tabs" role="tablist" aria-label="Question type"><button class="tab active" id="objectiveTab" type="button" role="tab" aria-selected="true">Objective <span>1,600</span></button><button class="tab" id="theoryTab" type="button" role="tab" aria-selected="false">Theory <span>30</span></button></div>
+        <div class="tabs-status"><div class="objective-timer" id="objectiveTimer" aria-live="polite"><span class="timer-clock" id="timerClock">45:00</span><span class="timer-copy" id="timerCopy">Choose a subject to start</span><button class="timer-reset" id="timerReset" type="button" hidden>Reset test</button></div><div class="results" id="resultCount" aria-live="polite"></div></div>
+      </div>
+      <div class="question-list" id="questionList"></div>
+      <nav class="pagination" id="pagination" aria-label="Question pages" hidden><button class="page-button" id="previousPage" type="button">← Previous</button><span id="pageStatus" aria-live="polite"></span><button class="page-button" id="nextPage" type="button">Next →</button></nav>
+      <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>No questions found</h3><p>Try changing a filter or search term.</p></div>
+      <div class="list-footer"><span>Questions are for revision and classroom practice.</span><button class="text-button" id="backToTop" type="button">Back to top ↑</button></div>
+    </section>
+    <aside class="notice"><span class="notice-icon">i</span><p><strong>About this practice set</strong><br>These original revision questions cover common SS1/SS2 topics found in West African senior secondary programmes. They are not official WAEC questions, and subject combinations and term-by-term schemes may vary by school. Confirm coverage with your teacher and current syllabus.</p></aside>
+  </main>
+  <footer><span>WASSCE Practice</span><span>Learn steadily. Improve daily.</span></footer>
+</body>
+</html>
